@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Profile Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:0072FF,100:FF00C8&height=200&section=header&text=Md%20Faruk%20Abdulla&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B2B%20Entrepreneur%20%E2%80%A2%20Systems%20Architect%20%E2%80%A2%20Builder&descFontSize=18&descAlignY=60&descAlign=50" width="100%" alt="Md Faruk Abdulla Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:0072FF,100:FF00C8&height=200&section=header&text=Md%20Faruk%20Abdulla&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B2B%20Founder%20%E2%80%A2%20Sales%20Systems%20%E2%80%A2%20Builder&descFontSize=18&descAlignY=60&descAlign=50" width="100%" alt="Md Faruk Abdulla Banner" />
 
 <!-- Typing Animated Banner -->
 <a href="https://byfarukabdulla.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&height=45&lines=Founder+%C2%B7+Builder+%C2%B7+Engineer;B2B+Entrepreneur+%26+Systems+Architect;Building+Todoal+%26+Expirack;A+man+of+his+word.+A+builder+by+nature.;B2B+Operations+%E2%86%92+Systems+%E2%86%92+Software+%E2%86%92+SaaS;Build+%E2%86%92+Ship+%E2%86%92+Learn+%E2%86%92+Scale" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&height=45&lines=Struggling+to+get+sales%3F;I+share+sales+strategies+that+finally+worked.+%F0%9F%92%B0;Real+ways+to+find+clients%2C+close+deals+%26+grow+revenue;Practical+sales+systems+%E2%80%94+no+theory%2C+no+fluff;A+man+of+his+word.+A+builder+by+nature." alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -35,11 +35,23 @@
 
 ---
 
+### 🚀 What I Do & How I Help
+
+> **Struggling to get sales? I've failed plenty of businesses, and I'm sharing the sales strategies that finally worked. 💰**  
+>  
+> I'm **Md Faruk Abdulla (Al-Amin)**, a B2B founder, and I share real ways to find clients, close deals and grow revenue.  
+>  
+> 🎯 **Practical sales systems, no theory, no fluff**  
+> 🔔 **Subscribe and learn how to get sales**  
+> 📩 **Collabs:** [byfarukabdulla@proton.me](mailto:byfarukabdulla@proton.me)
+
+---
+
 ### 👤 About Me
 
 > *"A man of his word. A builder by nature."*
 
-I am **Md Faruk Abdulla** (known as **Al-Amin**), a Dubai-based **B2B entrepreneur and systems architect**. Rather than following a conventional, purely theoretical software background, my approach is grounded in real-world commercial trade, industrial distribution, and business operations.
+I am **Md Faruk Abdulla** (known as **Al-Amin**), a Dubai-based **B2B founder and systems builder**. Rather than following a conventional, purely theoretical software background, my approach is grounded in real-world commercial trade, industrial distribution, and business operations.
 
 * 🏢 **Generational Foundation**: I grew up watching business from the inside across generations, learning the fundamental importance of trust, relationships, cash flow, resilience, and survival.
 * 🔄 **The Evolution**: Taking what my family built from traditional physical B2B trade and pushing it into the modern digital era — combining commercial operations with software, automation, and vertical SaaS.
