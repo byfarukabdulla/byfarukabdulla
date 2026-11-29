@@ -8,65 +8,30 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&height=45&lines=Struggling+to+get+sales%3F;I+share+sales+strategies+that+finally+worked.+%F0%9F%92%B0;Real+ways+to+find+clients%2C+close+deals+%26+grow+revenue;Practical+sales+systems+%E2%80%94+no+theory%2C+no+fluff;A+man+of+his+word.+A+builder+by+nature." alt="Typing SVG" />
 </a>
 
+<!-- Profile Identity & Focus Tags -->
 <p align="center">
-  <b>Known as Al-Amin</b> • Based in Dubai, UAE 🇦🇪
-</p>
-
-<!-- Quick Action Badges -->
-<p align="center">
-  <a href="https://byfarukabdulla.vercel.app">
-    <img src="https://img.shields.io/badge/Website-byfarukabdulla.vercel.app-0072FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-  <a href="https://ko-fi.com/byfarukabdulla">
-    <img src="https://img.shields.io/badge/Donate-Support%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" />
-  </a>
-  <a href="mailto:byfarukabdulla@proton.me">
-    <img src="https://img.shields.io/badge/Email-byfarukabdulla@proton.me-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/byfarukabdulla">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/byfarukabdulla">
-    <img src="https://img.shields.io/badge/X-Follow-111111?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
+  <img src="https://img.shields.io/badge/Identity-Md%20Faruk%20Abdulla%20(Al--Amin)-0072FF?style=flat-square" alt="Identity" />
+  <img src="https://img.shields.io/badge/Role-B2B%20Founder%20%26%20Builder-00C6FF?style=flat-square" alt="Role" />
+  <img src="https://img.shields.io/badge/Focus-Sales%20Systems%20%26%20Revenue%20Growth-6D4AFF?style=flat-square" alt="Focus" />
+  <img src="https://img.shields.io/badge/Location-Dubai%2C%20UAE%20%F0%9F%87%A6%F0%9F%87%AA-111111?style=flat-square" alt="Location" />
 </p>
 
 </div>
 
 ---
 
-### 🚀 What I Do & How I Help
-
-> **Struggling to get sales? I've failed plenty of businesses, and I'm sharing the sales strategies that finally worked. 💰**  
->  
-> I'm **Md Faruk Abdulla (Al-Amin)**, a B2B founder, and I share real ways to find clients, close deals and grow revenue.  
->  
-> 🎯 **Practical sales systems, no theory, no fluff**  
-> 🔔 **Subscribe and learn how to get sales**  
-> 📩 **Collabs:** [byfarukabdulla@proton.me](mailto:byfarukabdulla@proton.me)
-
----
-
-### 👤 About Me
+### 👤 About Me & What I Do
 
 > *"A man of his word. A builder by nature."*
 
-I am **Md Faruk Abdulla** (known as **Al-Amin**), a Dubai-based **B2B founder and systems builder**. Rather than following a conventional, purely theoretical software background, my approach is grounded in real-world commercial trade, industrial distribution, and business operations.
+**Struggling to get sales? I've failed plenty of businesses, and I'm sharing the sales strategies that finally worked. 💰**
 
-* 🏢 **Generational Foundation**: I grew up watching business from the inside across generations, learning the fundamental importance of trust, relationships, cash flow, resilience, and survival.
-* 🔄 **The Evolution**: Taking what my family built from traditional physical B2B trade and pushing it into the modern digital era — combining commercial operations with software, automation, and vertical SaaS.
-* 📖 **Documenting the Journey**: Sharing every business initiative, test, failure, and win along the way so the next generation doesn't have to start from scratch.
+I am **Md Faruk Abdulla (known as Al-Amin)** — a Dubai-based B2B founder turning real-world trade experience and digital systems into scalable revenue.
 
----
-
-### 📊 GitHub Activity
-
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=byfarukabdulla&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top Languages" />
-  <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=byfarukabdulla&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
-</div>
+* 🎯 **Practical sales systems** — no theory, no fluff
+* 📈 **Client acquisition & deal closing** — real, tested workflows
+* 🔔 **Follow & Subscribe** to learn how to get sales
+* 📩 **Collabs & Inquiries:** [byfarukabdulla@proton.me](mailto:byfarukabdulla@proton.me)
 
 ---
 
@@ -78,16 +43,13 @@ If any of my open-source tools, scripts, or writing have brought you value, save
   <a href="https://ko-fi.com/byfarukabdulla" target="_blank">
     <img src="https://img.shields.io/badge/Support%20Me%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support Me on Ko-fi" />
   </a>
-  <p>
-    <a href="https://ko-fi.com/byfarukabdulla"><b>ko-fi.com/byfarukabdulla</b></a>
-  </p>
 </div>
 
 ---
 
 ### 📬 Contact & Connect
 
-Whether you want to talk about B2B systems, software architecture, potential partnerships, investment, or just say hello — feel free to reach out across any of these channels:
+Whether you want to talk about B2B systems, sales strategies, partnerships, investment, or just say hello — feel free to reach out across any of these channels:
 
 <p align="center">
   <a href="https://byfarukabdulla.vercel.app">
